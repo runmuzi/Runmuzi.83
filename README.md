@@ -1,26 +1,4 @@
-# Runmuzi.83
-广告展览用品
-3m × 2.3m Tension Fabric Backdrop (Pop Up Display).
-Lightweight aluminum frame, tool-free quick setup, easy to assemble by one person in minutes. Stretch fabric with dye sublimation printing, smooth wrinkle-free surface and vibrant color. The fabric cover is removable and washable, the frame is reusable. Comes with a carry bag for easy transport. Perfect for trade shows, event check-in, product launches and photo booths. Custom logo & artwork available, single-sided or double-sided printing optional.
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="宽度=设备宽度，初始尺度=1.0">
-    <title>RUNMUZI - 定制活动展示物料</title>
-<style>
-       *{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif;}
-body{背景:#fff；颜色:#333；线高:1.6；}
-       header{background:#222;color:white;padding:20px;text-align:center;}
-        .容器{最大宽度:1100px；边距:0 auto；padding:20px；}
-        .product{边框:1px solid#eee;padding:16px;margin-bottom:16px;border-radius:8px;}
-h2{边缘底部:10px；color:#222；}
-        .form-box{background:#f7f7f7;padding:20px;border-radius:8px;margin-top:30px;}
-输入，textarea{宽度:100%；padding:10px；margin:8px 0；border:1px solid #ccc；border-radius:4px；}
-按钮{背景:#222；颜色:白色；padding:12px24px;border:none;border-radius:4px;cursor:pointer;}
-按钮:hover{背景:#444；}
-       footer{text-align:center;padding:15px;background:#222;color:#fff;margin-top:30px;}
-</style>
+
 </head>
 <body>
 <标题>

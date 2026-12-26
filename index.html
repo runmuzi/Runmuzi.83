@@ -13,3 +13,30 @@
 
 </body>
 </html>
+两个最可能的情况：
+情况 A：你不小心把 < 打成了别的、或者编辑器自动转成文字 &lt;，浏览器就不识别图片标签，直接打印出来。
+情况 B：你这个仓库是 Jekyll 自动渲染，如果你建的是 index.md（markdown）而不是 index.html，写法不一样。
+✅ 操作：
+确认文件名：必须是 index.html，不是 index.md
+全部清空里面旧内容，完整粘贴下面这一整块，不要手动改符号：
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>RUNMUZI</title>
+</head>
+<body>
+
+<h2>RUNMUZI 张力面料展示</h2>
+<p>为展会和活动定制广告背景。</p >
+< img src="100_1.jpg" width="600" alt="display banner">
+
+</body>
+</html>
+提交保存，去仓库 Actions 看一下，等 build 跑完（绿色成功）
+再打开网页，Ctrl + F5 强制刷新
+提交之后如果还是显示文字：
+去仓库检查：图片文件名确实是 100_1.jpg，和 index.html 在同一个文件夹
+打开 Actions，看有没有报错
+如果 Actions 显示成功，网页还是把代码打印出来，那就是文件类型不对，你再跟我说。
+等你粘贴提交好，我们再看。
